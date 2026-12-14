@@ -19,7 +19,7 @@ O ESP8266 cria sua própria rede Wi-Fi de 2,4 GHz e hospeda a página. O celular
 4. Conecte o Android à rede `Legenda-OLED` (ou ao nome configurado) e mantenha-se conectado mesmo quando o Android avisar que ela não tem internet.
 5. No Chrome, abra `http://192.168.4.1`.
 
-O firmware usa SDA no GPIO14 (D5) e SCL no GPIO4 (D2, em placas NodeMCU/Wemos D1 mini), com endereço I²C `0x3C`. Os números GPIO evitam depender dos aliases `D5` e `D2` definidos apenas por alguns perfis de placa.
+O firmware usa SDA em D5 e SCL em D2, com endereço I²C `0x3C`. Selecione na Arduino IDE o perfil correspondente à sua placa ESP8266 para que esses aliases sejam definidos.
 
 ## Voz e música
 

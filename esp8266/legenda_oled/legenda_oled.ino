@@ -9,8 +9,6 @@
 constexpr uint8_t OLED_ADDRESS = 0x3C;
 constexpr int SCREEN_WIDTH = 128;
 constexpr int SCREEN_HEIGHT = 64;
-constexpr uint8_t OLED_SDA_GPIO = 14;  // D5 em NodeMCU / Wemos D1 mini
-constexpr uint8_t OLED_SCL_GPIO = 4;   // D2 em NodeMCU / Wemos D1 mini
 
 Adafruit_SSD1306 display(SCREEN_WIDTH, SCREEN_HEIGHT, &Wire, -1);
 ESP8266WebServer server(80);
@@ -218,7 +216,7 @@ void handleCaption() {
 
 void setup() {
   Serial.begin(115200);
-  Wire.begin(OLED_SDA_GPIO, OLED_SCL_GPIO);
+  Wire.begin(D5, D2);  // SDA = D5, SCL = D2
 
   if (!display.begin(SSD1306_SWITCHCAPVCC, OLED_ADDRESS)) {
     Serial.println("Display nao encontrado");
