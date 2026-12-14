@@ -2,8 +2,6 @@
 
 Projeto novo para enviar texto do celular a um OLED SSD1306 ligado a um ESP8266.
 
-O sketch `display.ino.ino` existente fica fora deste projeto e não é alterado.
-
 ## Primeira etapa
 
 O ESP8266 cria sua própria rede Wi-Fi de 2,4 GHz e hospeda a página. O celular se conecta diretamente a ela; não é necessário roteador, internet ou placa Wi-Fi adicional para enviar texto digitado. Não é preciso instalar um aplicativo.
